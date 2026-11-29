@@ -3,8 +3,8 @@
 and run 'manage manifest_only' from the root of OS checkout. -->
 <manifest>
   <remote name="jos" fetch="https://github.com/dot166/" revision="refs/heads/17"/>
-  <remote name="grapheneos" fetch="https://github.com/GrapheneOS/" revision="refs/tags/2026111800"/>
-  <remote name="grapheneos-gitlab" fetch="https://gitlab.com/grapheneos/" revision="refs/tags/2026111800"/>
+  <remote name="grapheneos" fetch="https://github.com/GrapheneOS/" revision="refs/tags/2026112700"/>
+  <remote name="grapheneos-gitlab" fetch="https://gitlab.com/grapheneos/" revision="refs/tags/2026112700"/>
   <remote name="aosp" fetch="https://android.googlesource.com" review="https://android-review.googlesource.com/"/>
   <default revision="refs/tags/android-17.0.0_r1" remote="aosp" sync-j="4"/>
   <superproject name="platform/superproject" remote="aosp" revision="android-17.0.0_r1"/>
@@ -529,7 +529,7 @@ and run 'manage manifest_only' from the root of OS checkout. -->
   <project path="external/roboto-fonts" name="platform/external/roboto-fonts" groups="pdk"/>
   <project path="external/roboto-mono" name="platform/external/roboto-mono" groups="pdk"/>
   <project path="external/rootdev" name="platform/external/rootdev" groups="pdk"/>
-  <project path="external/rust/android-crates-io" name="platform/external/rust/android-crates-io" groups="pdk"/>
+  <project path="external/rust/android-crates-io" name="platform_external_rust_android-crates-io" groups="pdk" remote="grapheneos"/>
   <project path="external/rust/autocxx" name="platform/external/rust/autocxx" groups="pdk"/>
   <project path="external/rust/beto-rust" name="platform/external/rust/beto-rust" groups="pdk"/>
   <project path="external/rust/crabbyavif" name="platform/external/rust/crabbyavif" groups="pdk"/>
